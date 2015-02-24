@@ -29,6 +29,7 @@ If you want to use Surf "standalone" - meaning you implement your own deployment
     },
     "require": {
         "typo3/flow": "2.0.*",
+        "doctrine/migrations": "@dev",
 	"typo3/surf": "dev-master"
     },
     "require-dev": {
@@ -38,13 +39,13 @@ If you want to use Surf "standalone" - meaning you implement your own deployment
     },
     "scripts": {
         "post-update-cmd": [
-	        "TYPO3\\Flow\\Composer\\InstallerScripts::postUpdateAndInstall",
-	        "PunktDe\\Surf\\Composer\\InstallerScripts::postUpdateAndInstall"
+            "TYPO3\\Flow\\Composer\\InstallerScripts::postUpdateAndInstall",
+            "PunktDe\\Surf\\Composer\\InstallerScripts::postUpdateAndInstall"
         ],
-	    "post-install-cmd": [
-		    "TYPO3\\Flow\\Composer\\InstallerScripts::postUpdateAndInstall",
-	        "PunktDe\\Surf\\Composer\\InstallerScripts::postUpdateAndInstall"
-	    ]
+        "post-install-cmd": [
+            "TYPO3\\Flow\\Composer\\InstallerScripts::postUpdateAndInstall",
+            "PunktDe\\Surf\\Composer\\InstallerScripts::postUpdateAndInstall"
+        ]
     }
 }
 ````
