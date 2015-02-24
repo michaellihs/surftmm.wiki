@@ -48,3 +48,5 @@ If you want to use Surf "standalone" - meaning you implement your own deployment
     }
 }
 ````
+
+After you created this file, you can run `composer install` to make composer create the distribution for you.
