@@ -2,7 +2,7 @@
 
 Surf's a deployment tool that helps you transfer your web project from your development machine or continuous integration server to basically any other machine, i.e. your test and production servers.
 
-It is written in PHP and ships as a package for the (TYPO3 Flow Framework)[http://flow.typo3.org].
+It is written in PHP and ships as a package for the [TYPO3 Flow Framework](http://flow.typo3.org).
 
 # Where can I get it?
 
