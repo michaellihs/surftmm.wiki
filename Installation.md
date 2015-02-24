@@ -2,14 +2,16 @@
 
 If you have a TYPO3 Flow application to which you want to add a deployment, installing Surf as a package within this application is the way to go. In this case you can either add the corresponding composer package to your distribution with the following command:
 
-```shell
+````shell
 composer require typo3/surf:dev-master
-```
+````
 
 or you can manually add the following lines of code to your `composer.json` file:
 
 ````json
-
+"require": {
+    "typo3/surf": "dev-master"
+}
 ````
 
 # Using Surf as a standalone Application
@@ -32,7 +34,7 @@ If you want to use Surf "standalone" - meaning you implement your own deployment
     "require-dev": {
         "typo3/buildessentials": "2.0.*",
         "mikey179/vfsstream": "1.1.*",
-	"phpunit/phpunit": "3.7.*"
+        "phpunit/phpunit": "3.7.*"
     },
     "scripts": {
         "post-update-cmd": [
