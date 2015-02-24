@@ -17,3 +17,25 @@ or you can clone it from the [TYPO3 Git Server](https://git.typo3.org/Packages/T
 ```shell
 git clone https://git.typo3.org/Packages/TYPO3.Surf.git
 ```
+
+# Your first Deployment
+
+After installing Surf, you can now implement your very first deployment. Here are the quick steps to setup your deployment:
+
+1. Create a new folder `Packages/Application/VendorName.Surf/Configuration`
+
+1. Within the `Configuration` folder you just created, create a subfolder `Deployment`
+
+1. Create an empty file `quickstart.php` within this `Configuration` folder. Your folder structure should now look like this:
+
+````
+Packages/Application
+└── MichaelLihs.Surf
+    └── Configuration
+        └── Deployment
+            └── quickstart.php
+````
+
+````php
+
+````
