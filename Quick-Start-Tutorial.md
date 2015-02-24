@@ -36,6 +36,8 @@ Packages/Application
             └── quickstart.php
 ````
 
+1. Now add the following content to your `quickstart.php` file:
+
 ````php
 
 ````
