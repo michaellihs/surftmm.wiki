@@ -41,3 +41,15 @@ Packages/Application
 ````php
 
 ````
+
+1. Now ssh to the server you want to deploy to and create the following directory structure
+
+````
+# TODO add directory structure
+````
+
+1. Back on your development machine, go to the root directory of your Surf distribution and run the following command:
+
+````shell
+
+````
