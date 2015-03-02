@@ -20,6 +20,8 @@ git clone https://git.typo3.org/Packages/TYPO3.Surf.git
 
 # Your first Deployment
 
+This tutorial will create a deployment with the name `quickstart`.
+
 After installing Surf, you can now implement your very first deployment. Here are the quick steps to setup your deployment:
 
 1. Create a new folder `Packages/Application/VendorName.Surf/Configuration`
@@ -45,11 +47,11 @@ Packages/Application
 1. Now ssh to the server you want to deploy to and create the following directory structure
 
 ````
-# TODO add directory structure
+mkdir -p /__path__/__too__/__webspace__/__root__/staging/quickstart
 ````
 
-1. Back on your development machine, go to the root directory of your Surf distribution and run the following command:
+2. Back on your development machine, go to the root directory of your Surf distribution and run the following command:
 
 ````shell
-
+./flow surf:deploy quickstart --verbose
 ````
