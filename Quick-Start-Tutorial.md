@@ -20,6 +20,10 @@ git clone https://git.typo3.org/Packages/TYPO3.Surf.git
 
 # Your first Deployment
 
+## Prerequisites
+
+We assume that you have access to the machine you want to deploy your project to via ssh. Things get a lot easier, if you set up password-less ssh access with ssh-keys. [Find a tutorial for setting up passwordless ssh here.](http://askubuntu.com/questions/46930/how-can-i-set-up-password-less-ssh-login)
+
 This tutorial will create a deployment with the name `quickstart`.
 
 After installing Surf, you can now implement your very first deployment. Here are the quick steps to setup your deployment:
