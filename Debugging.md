@@ -8,6 +8,7 @@ You can use `surf:simulate` to run a simulation of the deployment:
 
 # Problems
 
+## cp: ... No such file or directory
 The following error occurs, if (parts of) the directory does not exist:
 
 ````
